@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/Prachii110/leetcode-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0938-range-sum-of-bst](https://github.com/Prachii110/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/Prachii110/leetcode-solutions/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
+| [1095-find-in-mountain-array](https://github.com/Prachii110/leetcode-solutions/tree/master/1095-find-in-mountain-array) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Prachii110/leetcode-solutions/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## DP on Trees
 |  |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/Prachii110/leetcode-solutions/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Prachii110/leetcode-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0904-fruit-into-baskets](https://github.com/Prachii110/leetcode-solutions/tree/master/0904-fruit-into-baskets) |
+| [1095-find-in-mountain-array](https://github.com/Prachii110/leetcode-solutions/tree/master/1095-find-in-mountain-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Prachii110/leetcode-solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Divide and Conquer
 |  |
@@ -284,4 +286,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Prachii110/leetcode-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1095-find-in-mountain-array](https://github.com/Prachii110/leetcode-solutions/tree/master/1095-find-in-mountain-array) |
+## Interactive
+|  |
+| ------- |
+| [1095-find-in-mountain-array](https://github.com/Prachii110/leetcode-solutions/tree/master/1095-find-in-mountain-array) |
 <!---LeetCode Topics End-->
